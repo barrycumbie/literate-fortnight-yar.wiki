@@ -19,7 +19,8 @@ So that I am qualified to work on a capstone dev team (and get an awesome job)
 
 ## Minimum Acceptance Criteria
 
-- From scratch, create a web-based model-view-controller (MVC) single page application (SPA)
+- ~From scratch,~ Create a web-based model-view-controller (MVC) single page application (SPA)
+  - To clarify: this is your work from Day 01, not creating a new one; built on your work thus far!
 - Required technology stack: node.js, express.js, MongoDB, etc.
 - Source code: configure a local and remote development environment using git & GitHub with proper security and access configurations, `.gitignore`
 - Development features to include: nodemon, RESTful API, dotenv (for secrets/credentials)
